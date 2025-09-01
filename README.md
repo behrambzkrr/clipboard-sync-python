@@ -20,12 +20,12 @@ git clone https://github.com/<your-username>/clipboard-sync-python.git
 cd clipboard-sync-python
 pip install -r requirements.txt
 
-## Run the server
+# Run the server
 ```bash
 python sync.py
 
-## Connect from another client (on same network)
+# Connect from another client (on same network)
 ```bash
 telnet <server-ip> 5000
 
-## Type messages and they will be broadcast to all connected clients
+# Type messages and they will be broadcast to all connected clients
